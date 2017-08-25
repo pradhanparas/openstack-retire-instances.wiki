@@ -25,8 +25,7 @@ do
         then
         {
         echo $vmid suspended
-	/usr/bin/nova suspend $vmid
+        /usr/bin/nova suspend $vmid
         }
     fi
-
 done </tmp/vms
