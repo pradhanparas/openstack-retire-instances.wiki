@@ -1,7 +1,9 @@
 Welcome to the openstack-retire-instances wiki!
 
 #!/bin/bash
+
 source /home/stack/overcloudrc-v3
+
 /usr/bin/nova list --all-tenants --fields name,created |awk -F'|' '!/ID/{print $2$4""}' > /tmp/vms
 yearolderdate="$(date "+%Y-%m-%d" -d "365 days ago")"
 while read line
