@@ -1,4 +1,6 @@
-Welcome to the openstack-retire-instances wiki!
+# **Openstack-retire-instances** 
+
+**This is tripleo specific but should work on any other openstack distributions**
 
 #!/bin/bash
 
