@@ -15,7 +15,7 @@ do
 
     createddate=`/usr/bin/awk -F'T[0-9][0-9]:[0-9][0-9]:[0-9][0-9][A-Z]' '{print $1}' <<<"$line" | /usr/bin/awk '{print $2 }'`
     
-cdate=`/usr/bin/date -d "$createddate" +%s`
+    cdate=`/usr/bin/date -d "$createddate" +%s`
 
     odate=`/usr/bin/date -d "$yearolderdate" +%s`
 
