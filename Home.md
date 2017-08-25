@@ -24,7 +24,7 @@ do
     if  [[ $odate > $cdate ]]
         then
         {
-        echo $vmid
+        echo $vmid suspended
 	/usr/bin/nova suspend $vmid
         }
     fi
